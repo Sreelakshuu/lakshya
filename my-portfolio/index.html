@@ -1,0 +1,784 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta
+    name="description"
+    content="Personal portfolio of M. Lakshya Sree — B.Tech CSE (AI & ML) 2nd Year student at Kuppam Engineering College. Aspiring Software Developer & AI/ML Enthusiast."
+  />
+  <title>M. Lakshya Sree | Portfolio</title>
+
+  <!-- Google Fonts (system fonts act as clean fallbacks when offline) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- External Stylesheet -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Thin progress bar at the top of the screen while scrolling -->
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <!-- =====================================================================
+       NAVIGATION BAR
+       Sticky header with desktop links, theme toggle, and mobile menu button
+       ===================================================================== -->
+  <header class="site-header" id="siteHeader">
+    <nav class="navbar container" aria-label="Primary navigation">
+      <!-- Brand / Logo -->
+      <a href="#home" class="brand" aria-label="M. Lakshya Sree — Back to top">
+        <span class="brand-mark" aria-hidden="true">LS</span>
+        <span class="brand-name">Lakshya<span class="accent-dot">.</span></span>
+      </a>
+
+      <!-- Navigation Links -->
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home" class="nav-link active">Home</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#education" class="nav-link">Education</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#certifications" class="nav-link">Certifications</a></li>
+        <li><a href="#resume" class="nav-link">Resume</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+
+      <!-- Action Buttons (Theme Toggle + Mobile Menu Button) -->
+      <div class="nav-actions">
+        <button
+          type="button"
+          class="icon-btn"
+          id="themeToggle"
+          aria-label="Toggle dark and light mode"
+          title="Switch theme"
+        >
+          <!-- Moon icon shown in light mode -->
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3a7 7 0 0 0 9.79 9.79z"></path>
+          </svg>
+          <!-- Sun icon shown in dark mode -->
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+        </button>
+
+        <!-- Mobile hamburger toggle -->
+        <button
+          type="button"
+          class="icon-btn mobile-toggle"
+          id="mobileToggle"
+          aria-label="Open navigation menu"
+          aria-expanded="false"
+          aria-controls="navLinks"
+        >
+          <span class="bar"></span>
+          <span class="bar"></span>
+          <span class="bar"></span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- ===================================================================
+         1. HOME / HERO SECTION
+         =================================================================== -->
+    <section class="hero section" id="home">
+      <div class="container hero-grid">
+        <!-- Left column: introduction text -->
+        <div class="hero-content reveal">
+          <p class="status-pill">
+            <span class="status-dot" aria-hidden="true"></span>
+            B.Tech CSE (AI &amp; ML) &bull; 2nd Year Student
+          </p>
+
+          <h1 class="hero-title">
+            Hi, I&rsquo;m <span class="gradient-text">M. Lakshya Sree</span>
+          </h1>
+
+          <p class="hero-role">
+            Aspiring Software Developer | AI &amp; ML Enthusiast
+          </p>
+
+          <p class="hero-tagline">
+            &ldquo;Learning Today, Building Tomorrow.&rdquo;
+          </p>
+
+          <p class="hero-summary">
+            I am a 2nd-year undergraduate student at <strong>Kuppam Engineering College</strong>,
+            building strong programming fundamentals in C and Java while exploring web development,
+            artificial intelligence, and machine learning one step at a time.
+          </p>
+
+          <div class="hero-cta">
+            <a href="#projects" class="btn btn-primary">Explore Projects</a>
+            <a href="#contact" class="btn btn-secondary">Get in Touch</a>
+          </div>
+        </div>
+
+        <!-- Right column: replaceable profile photograph -->
+        <div class="hero-media reveal">
+          <div class="photo-frame">
+            <!--
+              REPLACE YOUR PHOTO:
+              Save your image as assets/profile.jpg.
+              If profile.jpg is not present yet, script.js automatically displays
+              assets/profile-placeholder.svg so you never see a broken image.
+            -->
+            <img
+              src="assets/profile.jpg"
+              alt="Portrait photograph of M. Lakshya Sree"
+              class="profile-photo"
+              id="profilePhoto"
+              width="340"
+              height="340"
+            />
+            <div class="photo-badge" aria-hidden="true">
+              <span class="mono-label">KEC &bull; CSE (AI &amp; ML)</span>
+            </div>
+          </div>
+          <p class="photo-caption">
+            Photo slot: save your image at <code>assets/profile.jpg</code>
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         2. ABOUT ME SECTION
+         =================================================================== -->
+    <section class="section section-alt" id="about">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker">01 &bull; About Me</span>
+          <h2 class="section-title">My Learning Journey</h2>
+          <p class="section-subtitle">
+            An honest snapshot of where I am today and the developer I am working to become.
+          </p>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-text card reveal">
+            <p>
+              I am <strong>M. Lakshya Sree</strong>, a 2nd-year <strong>B.Tech</strong> student
+              pursuing <strong>Computer Science and Engineering (Artificial Intelligence and Machine Learning)</strong>
+              at <strong>Kuppam Engineering College</strong>.
+            </p>
+            <p>
+              My programming journey started with <strong>C</strong> and <strong>Java</strong>, where
+              I am focusing on problem solving, logic building, and core computer science concepts.
+              Alongside college coursework, I am gradually learning <strong>HTML, CSS, and JavaScript</strong>
+              to bring my ideas to the web.
+            </p>
+            <p>
+              My career interests lie in <strong>Software Development</strong> and
+              <strong>Artificial Intelligence &amp; Machine Learning</strong>. Rather than rushing
+              ahead, I believe in consistent practice, building small projects, and sharing my
+              progress transparently as I grow.
+            </p>
+          </div>
+
+          <div class="about-facts reveal">
+            <article class="fact-card card">
+              <span class="fact-label">Degree &amp; Branch</span>
+              <h3 class="fact-value">B.Tech in CSE (AI &amp; ML)</h3>
+              <p>Currently in my 2nd Year</p>
+            </article>
+
+            <article class="fact-card card">
+              <span class="fact-label">College</span>
+              <h3 class="fact-value">Kuppam Engineering College</h3>
+              <p>Undergraduate student</p>
+            </article>
+
+            <article class="fact-card card">
+              <span class="fact-label">Career Interests</span>
+              <h3 class="fact-value">Software Dev &amp; AI / ML</h3>
+              <p>Focused on strong fundamentals</p>
+            </article>
+
+            <article class="fact-card card">
+              <span class="fact-label">Current Focus</span>
+              <h3 class="fact-value">C, Java &amp; Web Basics</h3>
+              <p>Learning step by step through practice</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         3. SKILLS SECTION (Honest skill stages — no fake percentages)
+         =================================================================== -->
+    <section class="section" id="skills">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker">02 &bull; Skills</span>
+          <h2 class="section-title">Technical Skills</h2>
+          <p class="section-subtitle">
+            I prefer showing honest learning stages instead of inflated percentage bars.
+          </p>
+        </div>
+
+        <div class="skills-grid">
+          <!-- Programming Languages -->
+          <article class="skill-card card reveal">
+            <div class="skill-top">
+              <h3 class="skill-name">C Programming</h3>
+              <span class="level-badge level-foundational">Foundational</span>
+            </div>
+            <p class="skill-desc">
+              Variables, loops, functions, arrays, strings, pointers, and basic problem solving.
+            </p>
+            <div class="level-meter" aria-label="Honest level: Foundational">
+              <span class="meter-step active"></span>
+              <span class="meter-step active"></span>
+              <span class="meter-step"></span>
+              <span class="meter-step"></span>
+            </div>
+          </article>
+
+          <article class="skill-card card reveal">
+            <div class="skill-top">
+              <h3 class="skill-name">Java</h3>
+              <span class="level-badge level-foundational">Foundational</span>
+            </div>
+            <p class="skill-desc">
+              Core syntax, control flow, object-oriented programming basics, and console practice.
+            </p>
+            <div class="level-meter" aria-label="Honest level: Foundational">
+              <span class="meter-step active"></span>
+              <span class="meter-step active"></span>
+              <span class="meter-step"></span>
+              <span class="meter-step"></span>
+            </div>
+          </article>
+
+          <!-- Web Fundamentals -->
+          <article class="skill-card card reveal">
+            <div class="skill-top">
+              <h3 class="skill-name">HTML5</h3>
+              <span class="level-badge level-beginner">Learning</span>
+            </div>
+            <p class="skill-desc">
+              Semantic page structure, forms, accessible markup, and clean document layouts.
+            </p>
+            <div class="level-meter" aria-label="Honest level: Learning">
+              <span class="meter-step active"></span>
+              <span class="meter-step active"></span>
+              <span class="meter-step"></span>
+              <span class="meter-step"></span>
+            </div>
+          </article>
+
+          <article class="skill-card card reveal">
+            <div class="skill-top">
+              <h3 class="skill-name">CSS3</h3>
+              <span class="level-badge level-beginner">Learning</span>
+            </div>
+            <p class="skill-desc">
+              Styling, Flexbox, CSS Grid, responsive media queries, variables, and subtle transitions.
+            </p>
+            <div class="level-meter" aria-label="Honest level: Learning">
+              <span class="meter-step active"></span>
+              <span class="meter-step"></span>
+              <span class="meter-step"></span>
+              <span class="meter-step"></span>
+            </div>
+          </article>
+
+          <article class="skill-card card reveal">
+            <div class="skill-top">
+              <h3 class="skill-name">JavaScript</h3>
+              <span class="level-badge level-beginner">Beginner</span>
+            </div>
+            <p class="skill-desc">
+              DOM manipulation, event listeners, form validation, and adding basic interactivity.
+            </p>
+            <div class="level-meter" aria-label="Honest level: Beginner">
+              <span class="meter-step active"></span>
+              <span class="meter-step"></span>
+              <span class="meter-step"></span>
+              <span class="meter-step"></span>
+            </div>
+          </article>
+
+          <!-- AI & ML -->
+          <article class="skill-card card reveal">
+            <div class="skill-top">
+              <h3 class="skill-name">AI &amp; Machine Learning</h3>
+              <span class="level-badge level-exploring">Exploring</span>
+            </div>
+            <p class="skill-desc">
+              Building conceptual understanding through my B.Tech specialization and introductory study.
+            </p>
+            <div class="level-meter" aria-label="Honest level: Exploring">
+              <span class="meter-step active"></span>
+              <span class="meter-step"></span>
+              <span class="meter-step"></span>
+              <span class="meter-step"></span>
+            </div>
+          </article>
+        </div>
+
+        <!-- Transparent level legend -->
+        <div class="skill-legend reveal" aria-label="Skill stage guide">
+          <span><strong>1 bar:</strong> Exploring / Beginner</span>
+          <span><strong>2 bars:</strong> Foundational / Learning</span>
+          <span><strong>3 bars:</strong> Comfortable</span>
+          <span><strong>4 bars:</strong> Proficient</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         4. EDUCATION SECTION
+         =================================================================== -->
+    <section class="section section-alt" id="education">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker">03 &bull; Education</span>
+          <h2 class="section-title">Academic Background</h2>
+          <p class="section-subtitle">
+            My current degree program and editable placeholders for earlier academics.
+          </p>
+        </div>
+
+        <div class="timeline">
+          <!-- Current Degree -->
+          <article class="timeline-item card reveal">
+            <div class="timeline-dot" aria-hidden="true"></div>
+            <div class="timeline-meta">
+              <span class="timeline-badge">Currently Pursuing &bull; 2nd Year</span>
+              <span class="mono-label">[Add Start Year &ndash; Expected Graduation]</span>
+            </div>
+            <h3 class="timeline-title">
+              B.Tech in Computer Science and Engineering (AI &amp; ML)
+            </h3>
+            <p class="timeline-org">Kuppam Engineering College</p>
+            <p class="timeline-desc">
+              Focusing on core computer science foundations, programming in C and Java, and
+              building a strong base for Artificial Intelligence and Machine Learning.
+            </p>
+          </article>
+
+          <!-- Replaceable Placeholder: Intermediate / 12th -->
+          <article class="timeline-item card placeholder-card reveal">
+            <div class="timeline-dot muted" aria-hidden="true"></div>
+            <div class="timeline-meta">
+              <span class="timeline-badge placeholder-badge">Replaceable Placeholder</span>
+              <span class="mono-label">[Add Year Range]</span>
+            </div>
+            <h3 class="timeline-title">Intermediate (12th) / Higher Secondary</h3>
+            <p class="timeline-org">[Enter Your College / School Name]</p>
+            <p class="timeline-desc">
+              Replace this card in <code>index.html</code> with your actual board, stream, and year
+              &mdash; or remove this block if you prefer not to list it.
+            </p>
+          </article>
+
+          <!-- Replaceable Placeholder: SSC / 10th -->
+          <article class="timeline-item card placeholder-card reveal">
+            <div class="timeline-dot muted" aria-hidden="true"></div>
+            <div class="timeline-meta">
+              <span class="timeline-badge placeholder-badge">Replaceable Placeholder</span>
+              <span class="mono-label">[Add Year]</span>
+            </div>
+            <h3 class="timeline-title">SSC (10th Grade)</h3>
+            <p class="timeline-org">[Enter Your School Name]</p>
+            <p class="timeline-desc">
+              Replace this card in <code>index.html</code> with your actual school details, or
+              delete it if you want to keep only your college degree.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         5. PROJECTS SECTION
+         StoneMate is clearly marked as "In Progress" (not completed).
+         =================================================================== -->
+    <section class="section" id="projects">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker">04 &bull; Projects</span>
+          <h2 class="section-title">Projects &amp; Works in Progress</h2>
+          <p class="section-subtitle">
+            Honest documentation of what I am actively building and future slots as I grow.
+          </p>
+        </div>
+
+        <div class="projects-grid">
+          <!-- Featured Project In Progress: StoneMate -->
+          <article class="project-card card featured-project reveal">
+            <div class="project-header">
+              <span class="status-tag status-progress">In Progress</span>
+              <span class="mono-label">Active Development</span>
+            </div>
+
+            <h3 class="project-title">StoneMate</h3>
+            <p class="project-desc">
+              Currently under active development. StoneMate is my ongoing project where I am
+              applying what I learn in software development. <em>Replace this paragraph with a
+              brief summary of StoneMate&rsquo;s problem statement and features as you build it.</em>
+            </p>
+
+            <ul class="tag-list" aria-label="Technologies used">
+              <li class="tag">[Add Tech 1]</li>
+              <li class="tag">[Add Tech 2]</li>
+              <li class="tag">[Add Tech 3]</li>
+            </ul>
+
+            <div class="project-links">
+              <!-- Replace href="#" with your real GitHub repository URL once uploaded -->
+              <a href="#" class="project-link link-disabled" aria-disabled="true" data-placeholder-link="true">
+                GitHub Repo (Coming Soon)
+              </a>
+              <!-- Replace href="#" with your real live demo URL once deployed -->
+              <a href="#" class="project-link link-disabled" aria-disabled="true" data-placeholder-link="true">
+                Live Demo (Coming Soon)
+              </a>
+            </div>
+          </article>
+
+          <!-- Placeholder Slot 2 -->
+          <article class="project-card card placeholder-card reveal">
+            <div class="project-header">
+              <span class="status-tag status-planned">Placeholder Slot</span>
+              <span class="mono-label">Future Project</span>
+            </div>
+
+            <h3 class="project-title">[Future Project Title]</h3>
+            <p class="project-desc">
+              Copy and edit this card when you build a new C, Java, or Web project. Describe the
+              goal, what you learned, and how visitors can try or inspect it.
+            </p>
+
+            <ul class="tag-list" aria-label="Technologies used">
+              <li class="tag">C / Java</li>
+              <li class="tag">[Update Stack]</li>
+            </ul>
+
+            <div class="project-links">
+              <a href="#" class="project-link link-disabled" aria-disabled="true" data-placeholder-link="true">
+                GitHub Repo
+              </a>
+              <a href="#" class="project-link link-disabled" aria-disabled="true" data-placeholder-link="true">
+                Live Demo
+              </a>
+            </div>
+          </article>
+
+          <!-- Placeholder Slot 3 -->
+          <article class="project-card card placeholder-card reveal">
+            <div class="project-header">
+              <span class="status-tag status-planned">Placeholder Slot</span>
+              <span class="mono-label">Future Project</span>
+            </div>
+
+            <h3 class="project-title">[Future AI &amp; ML Project]</h3>
+            <p class="project-desc">
+              Reserved for an upcoming beginner-friendly AI &amp; ML or web experiment. Update
+              this card once you have working code pushed to GitHub.
+            </p>
+
+            <ul class="tag-list" aria-label="Technologies used">
+              <li class="tag">AI / ML</li>
+              <li class="tag">[Update Stack]</li>
+            </ul>
+
+            <div class="project-links">
+              <a href="#" class="project-link link-disabled" aria-disabled="true" data-placeholder-link="true">
+                GitHub Repo
+              </a>
+              <a href="#" class="project-link link-disabled" aria-disabled="true" data-placeholder-link="true">
+                Live Demo
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         6. CERTIFICATIONS SECTION (Replaceable placeholders only)
+         =================================================================== -->
+    <section class="section section-alt" id="certifications">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker">05 &bull; Certifications</span>
+          <h2 class="section-title">Certificates &amp; Courses</h2>
+          <p class="section-subtitle">
+            Replaceable slots ready for your real certificates, NPTEL courses, and workshops.
+          </p>
+        </div>
+
+        <div class="certs-grid">
+          <!-- Certificate Placeholder 1 -->
+          <article class="cert-card card placeholder-card reveal">
+            <div class="cert-top">
+              <span class="cert-icon" aria-hidden="true">&#128196;</span>
+              <span class="mono-label">Slot 1 &bull; [Add Date]</span>
+            </div>
+            <h3 class="cert-title">[Certificate Name Here]</h3>
+            <p class="cert-issuer">Issued by: [Platform / Organization / College]</p>
+            <p class="cert-note">
+              Save your certificate file in <code>assets/</code> and update this card&rsquo;s link
+              to your certificate image, PDF, or verification URL.
+            </p>
+            <a href="#" class="cert-link link-disabled" aria-disabled="true" data-placeholder-link="true">
+              View Certificate (Placeholder)
+            </a>
+          </article>
+
+          <!-- Certificate Placeholder 2 -->
+          <article class="cert-card card placeholder-card reveal">
+            <div class="cert-top">
+              <span class="cert-icon" aria-hidden="true">&#128196;</span>
+              <span class="mono-label">Slot 2 &bull; [Add Date]</span>
+            </div>
+            <h3 class="cert-title">[Workshop / Course Title]</h3>
+            <p class="cert-issuer">Issued by: [Organization / NPTEL / Coursera]</p>
+            <p class="cert-note">
+              Replace with an authentic certificate you have earned. Never list incomplete courses
+              as completed certificates.
+            </p>
+            <a href="#" class="cert-link link-disabled" aria-disabled="true" data-placeholder-link="true">
+              View Certificate (Placeholder)
+            </a>
+          </article>
+
+          <!-- Certificate Placeholder 3 -->
+          <article class="cert-card card placeholder-card reveal">
+            <div class="cert-top">
+              <span class="cert-icon" aria-hidden="true">&#128196;</span>
+              <span class="mono-label">Slot 3 &bull; [Add Date]</span>
+            </div>
+            <h3 class="cert-title">[Upcoming Certification]</h3>
+            <p class="cert-issuer">Issued by: [Provider Name]</p>
+            <p class="cert-note">
+              Duplicate this <code>&lt;article class="cert-card"&gt;</code> block anytime you want
+              to showcase more verified credentials.
+            </p>
+            <a href="#" class="cert-link link-disabled" aria-disabled="true" data-placeholder-link="true">
+              View Certificate (Placeholder)
+            </a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         7. RESUME SECTION
+         =================================================================== -->
+    <section class="section" id="resume">
+      <div class="container">
+        <div class="resume-banner card reveal">
+          <div class="resume-info">
+            <span class="section-kicker">06 &bull; Resume</span>
+            <h2 class="resume-title">Download My Resume</h2>
+            <p class="resume-desc">
+              Looking for a quick overview of my education, technical skills, and ongoing work?
+              Download the latest PDF copy of my resume.
+            </p>
+            <div class="resume-instructions">
+              <strong>How to add your PDF:</strong>
+              Export your resume as a PDF, name it <code>resume.pdf</code>, and place it inside
+              <code>my-portfolio/assets/resume.pdf</code>. The button will then download your real
+              file automatically.
+            </div>
+          </div>
+
+          <div class="resume-action">
+            <a
+              href="assets/resume.pdf"
+              download="M_Lakshya_Sree_Resume.pdf"
+              class="btn btn-primary btn-lg"
+              id="resumeDownloadBtn"
+            >
+              <!-- Download icon -->
+              <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                <polyline points="7 10 12 15 17 10"></polyline>
+                <line x1="12" y1="15" x2="12" y2="3"></line>
+              </svg>
+              Download Resume (PDF)
+            </a>
+            <p class="resume-hint" id="resumeStatus" role="status" aria-live="polite">
+              File path: <code>assets/resume.pdf</code>
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         8. CONTACT SECTION
+         Includes email copy button, social links, and validated frontend form
+         =================================================================== -->
+    <section class="section section-alt" id="contact">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker">07 &bull; Contact</span>
+          <h2 class="section-title">Let&rsquo;s Connect</h2>
+          <p class="section-subtitle">
+            I&rsquo;m always glad to connect with fellow students, mentors, developers, and recruiters.
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <!-- Left column: Direct contact info & social profiles -->
+          <div class="contact-info reveal">
+            <div class="card contact-card">
+              <h3 class="contact-card-title">Email</h3>
+              <a href="mailto:chintulakshya12@gmail.com" class="contact-email" id="emailText">
+                chintulakshya12@gmail.com
+              </a>
+              <button type="button" class="btn btn-secondary btn-sm" id="copyEmailBtn">
+                Copy Email
+              </button>
+              <span class="copy-feedback" id="copyFeedback" role="status" aria-live="polite"></span>
+            </div>
+
+            <div class="card contact-card">
+              <h3 class="contact-card-title">Profiles</h3>
+              <p class="contact-note">
+                Replace the placeholder URLs below in <code>index.html</code> with your real
+                GitHub and LinkedIn profile links.
+              </p>
+              <div class="social-links-list">
+                <!-- Replace YOUR-USERNAME with your actual GitHub username -->
+                <a
+                  href="https://github.com/YOUR-USERNAME"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="social-row"
+                >
+                  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.02 10.02 0 0 0 22 12.017C22 6.484 17.522 2 12 2z" />
+                  </svg>
+                  <span>GitHub <small>(update link)</small></span>
+                </a>
+
+                <!-- Replace YOUR-LINKEDIN-HANDLE with your actual LinkedIn profile slug -->
+                <a
+                  href="https://www.linkedin.com/in/YOUR-LINKEDIN-HANDLE"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="social-row"
+                >
+                  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z" />
+                  </svg>
+                  <span>LinkedIn <small>(update link)</small></span>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right column: Validated contact form -->
+          <div class="card contact-form-card reveal">
+            <form id="contactForm" novalidate>
+              <div class="form-group">
+                <label for="nameInput">Full Name</label>
+                <input
+                  type="text"
+                  id="nameInput"
+                  name="name"
+                  placeholder="Enter your name"
+                  autocomplete="name"
+                  required
+                />
+                <small class="error-msg" id="nameError"></small>
+              </div>
+
+              <div class="form-group">
+                <label for="emailInput">Email Address</label>
+                <input
+                  type="email"
+                  id="emailInput"
+                  name="email"
+                  placeholder="you@example.com"
+                  autocomplete="email"
+                  required
+                />
+                <small class="error-msg" id="emailError"></small>
+              </div>
+
+              <div class="form-group">
+                <label for="subjectInput">Subject</label>
+                <input
+                  type="text"
+                  id="subjectInput"
+                  name="subject"
+                  placeholder="Internship inquiry, collaboration, or hello"
+                  required
+                />
+                <small class="error-msg" id="subjectError"></small>
+              </div>
+
+              <div class="form-group">
+                <label for="messageInput">Message</label>
+                <textarea
+                  id="messageInput"
+                  name="message"
+                  rows="4"
+                  placeholder="Write your message here (at least 10 characters)..."
+                  required
+                ></textarea>
+                <small class="error-msg" id="messageError"></small>
+              </div>
+
+              <button type="submit" class="btn btn-primary btn-full">
+                Validate Message
+              </button>
+
+              <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+            </form>
+
+            <!-- Honest technical note: frontend-only forms do not send emails -->
+            <div class="form-disclaimer">
+              <strong>Note:</strong> This portfolio uses HTML, CSS, and vanilla JavaScript only, so
+              submitting this form validates your input in the browser and <em>does not actually send
+              an email</em>. To receive real emails for free, connect a service like
+              <strong>Formspree</strong> or <strong>Web3Forms</strong> (instructions are inside
+              <code>README.md</code>).
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =====================================================================
+       9. FOOTER
+       ===================================================================== -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <p class="footer-copy">
+          &copy; <span id="currentYear">2026</span> <strong>M. Lakshya Sree</strong>. All rights reserved.
+        </p>
+        <p class="footer-tagline">Learning Today, Building Tomorrow.</p>
+      </div>
+
+      <div class="footer-links">
+        <a href="mailto:chintulakshya12@gmail.com" aria-label="Email M. Lakshya Sree">Email</a>
+        <a href="https://github.com/YOUR-USERNAME" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://www.linkedin.com/in/YOUR-LINKEDIN-HANDLE" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a href="#home" class="back-to-top">Back to Top &uarr;</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- External JavaScript (loaded at the end so HTML elements exist first) -->
+  <script src="script.js"></script>
+</body>
+</html>

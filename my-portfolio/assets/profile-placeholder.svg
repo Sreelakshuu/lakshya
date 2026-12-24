@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" role="img" aria-label="M. Lakshya Sree profile photo placeholder">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#4f46e5" />
+      <stop offset="100%" stop-color="#0d9488" />
+    </linearGradient>
+  </defs>
+  <rect width="400" height="400" rx="48" fill="url(#bg)" />
+  <circle cx="200" cy="152" r="58" fill="#ffffff" fill-opacity="0.22" />
+  <path d="M96 340c0-58 46-96 104-96s104 38 104 96" fill="#ffffff" fill-opacity="0.22" />
+  <text x="200" y="218" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="88" font-weight="700" fill="#ffffff" letter-spacing="2">LS</text>
+  <text x="200" y="366" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="16" font-weight="500" fill="#ffffff" fill-opacity="0.9">Add assets/profile.jpg</text>
+</svg>

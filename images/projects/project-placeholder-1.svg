@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" role="img" aria-label="Sample Java or C project preview template">
+  <defs>
+    <linearGradient id="bg1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0e162e" />
+      <stop offset="100%" stop-color="#221e4d" />
+    </linearGradient>
+    <linearGradient id="bar1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#7c3aed" />
+      <stop offset="100%" stop-color="#c4b5fd" />
+    </linearGradient>
+  </defs>
+  <rect width="640" height="400" fill="url(#bg1)" />
+  <circle cx="520" cy="80" r="140" fill="#8b5cf6" opacity="0.16" />
+  <!-- Code Window Mock -->
+  <rect x="64" y="64" width="512" height="272" rx="18" fill="#121a33" stroke="#a78bfa" stroke-opacity="0.35" stroke-width="1.5" />
+  <rect x="64" y="64" width="512" height="42" rx="18" fill="#182242" />
+  <circle cx="94" cy="85" r="6" fill="#c4b5fd" opacity="0.7" />
+  <circle cx="116" cy="85" r="6" fill="#8b5cf6" opacity="0.6" />
+  <circle cx="138" cy="85" r="6" fill="#6366f1" opacity="0.6" />
+  <text x="166" y="90" font-family="Consolas, monospace" font-size="13" fill="#9fb0d8">Main.java  /  program.c</text>
+  <!-- Abstract code bars -->
+  <rect x="96" y="138" width="160" height="12" rx="6" fill="url(#bar1)" opacity="0.9" />
+  <rect x="116" y="168" width="240" height="10" rx="5" fill="#64748b" opacity="0.45" />
+  <rect x="116" y="192" width="195" height="10" rx="5" fill="#a78bfa" opacity="0.55" />
+  <rect x="116" y="216" width="290" height="10" rx="5" fill="#64748b" opacity="0.38" />
+  <rect x="96" y="248" width="120" height="10" rx="5" fill="#8b5cf6" opacity="0.55" />
+  <text x="320" y="302" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="15" font-weight="600" fill="#d9d0ff">Replace With Your Project Screenshot</text>
+</svg>
